@@ -1,3 +1,4 @@
+## Live Demo
 # ShopEase — Online Electronics Store
 
 A full-stack e-commerce web application for an electronics store. Built with HTML, CSS, JavaScript, AngularJS 1.8 on the frontend and PHP 8 + MySQL on the backend. No frameworks, no build tools, no TypeScript — just clean, readable code.
